@@ -120,9 +120,9 @@ First part of ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\at\\README.md:
      user1.2048.new.5.bin        0x01000
      esp_init_data_default.bin   0x1fc000
      blank.bin                   0xfe000 & 0x1fe000
+</pre>
 
 For an **ESP8266 with 8 Mbit / 1 Mbyte flash**, configure the ESP8266 Download Tool according to the information from the README.md file like below. Some deduction must be done, to find the correct files:
-</pre>
 
 <table>
 <col width="33%" />
@@ -132,16 +132,16 @@ For an **ESP8266 with 8 Mbit / 1 Mbyte flash**, configure the ESP8266 Download T
 <tbody>
 <tr class="odd">
 <td align="left"><strong>Text from README.md</strong></td>
-<td align="left"><strong>Remark**</strong></td>
-<td align="left"><strong>Firmware file**</strong></td>
-<td align="left"><strong>Start address**</strong></td>
+<td align="left"><strong>Remark</strong></td>
+<td align="left"><strong>Firmware file</strong></td>
+<td align="left"><strong>Start address</strong></td>
 <tr class="even">
 <td>
-boot\_v1.2+.bin                  0x00000
+boot_v1.2+.bin                  0x00000
 </td><td>
 This means to choose a file with bootloader with version 1.2 or newer
 </td><td>
-bin\\boot\_v1.7.bin
+bin\boot_v1.7.bin
 </td><td>
 0x0
 </td></tr><tr class="odd"><td>
@@ -149,15 +149,15 @@ user1.1024.new.2.bin      0x01000
 </td><td>
 Finds this file in the 512+512 folder
 </td><td>
-bin\\at\\512+512\\user1.1024.new.2.bin
+bin\at\512+512\user1.1024.new.2.bin
 </td><td>
 0x1000
 </td></tr><tr class="even"><td>
-esp\_init\_data\_default.bin  0xfc000
+esp_init_data_default.bin  0xfc000
 </td><td>
-Matches with esp\_init\_data\_default\_v08.bin
+Matches with esp_init_data_default_v08.bin
 </td><td>
-bin\\esp\_init\_data\_default\_v08.bin
+bin\esp_init_data_default_v08.bin
 </td><td>
 0xfc000
 </td></tr><tr class="odd"><td>
@@ -166,13 +166,13 @@ blank.bin           0x7e000 & 0xfe000
 </td><td>
 With two start addresses, this file must be flashed into two addresses
 </td><td>
-bin\\blank.bin
+bin\blank.bin
 </td><td>
 0x7e000
 </td></tr><tr class="odd"><td>
-bin\\blank.bin
-</td><td>
 &nbsp;
+</td><td>
+bin\blank.bin
 </td><td>
 &nbsp;
 </td><td>
