@@ -171,9 +171,9 @@ bin\blank.bin
 </td></tr><tr class="odd"><td>
 &nbsp;
 </td><td>
-bin\blank.bin
-</td><td>
 &nbsp;
+</td><td>
+bin\blank.bin
 </td><td>
 0xfe000
 </td></tr>
