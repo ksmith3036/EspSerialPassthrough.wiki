@@ -81,92 +81,105 @@ Content of firmware download from espressif:
 
 <pre><code>
 <b>Filename                                                                   Size</b>
- ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\.DS\_Store                                         8196
- ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\ESP8266 NonOS AT Release Note.pdf                117598
- ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\.DS\_Store                                   10244
- ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\blank.bin                                     4096
- ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\boot\_v1.7.bin                                4080
- ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\esp\_init\_data\_default\_v08.bin              128
- ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\at\\.DS\_Store                                8196
- ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\at\\README.md                                 2182
- ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\at\\1024+1024\\user1.2048.new.5.bin         413444
- ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\at\\1024+1024\\user2.2048.new.5.bin         413444
- ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\at\\512+512\\user1.1024.new.2.bin           413444
- ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\at\\512+512\\user2.1024.new.2.bin           413444
- ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\at\_sdio\\README.md                           1764
- ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\at\_sdio\\1024+1024\\user1.2048.new.5.bin   461732
- ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\at\_sdio\\1024+1024\\user2.2048.new.5.bin   461732
+ ESP8266_NonOS_AT_Bin_V1.7.4\.DS_Store                                          8196
+ ESP8266_NonOS_AT_Bin_V1.7.4\ESP8266 NonOS AT Release Note.pdf                117598
+ ESP8266_NonOS_AT_Bin_V1.7.4\bin\.DS_Store                                     10244
+ ESP8266_NonOS_AT_Bin_V1.7.4\bin\blank.bin                                      4096
+ ESP8266_NonOS_AT_Bin_V1.7.4\bin\boot_v1.7.bin                                  4080
+ ESP8266_NonOS_AT_Bin_V1.7.4\bin\esp_init_data_default_v08.bin                   128
+ ESP8266_NonOS_AT_Bin_V1.7.4\bin\at\.DS_Store                                   8196
+ ESP8266_NonOS_AT_Bin_V1.7.4\bin\at\README.md                                   2182
+ ESP8266_NonOS_AT_Bin_V1.7.4\bin\at\1024+1024\user1.2048.new.5.bin            413444
+ ESP8266_NonOS_AT_Bin_V1.7.4\bin\at\1024+1024\user2.2048.new.5.bin            413444
+ ESP8266_NonOS_AT_Bin_V1.7.4\bin\at\512+512\user1.1024.new.2.bin              413444
+ ESP8266_NonOS_AT_Bin_V1.7.4\bin\at\512+512\user2.1024.new.2.bin              413444
+ ESP8266_NonOS_AT_Bin_V1.7.4\bin\at_sdio\README.md                              1764
+ ESP8266_NonOS_AT_Bin_V1.7.4\bin\at_sdio\1024+1024\user1.2048.new.5.bin       461732
+ ESP8266_NonOS_AT_Bin_V1.7.4\bin\at_sdio\1024+1024\user2.2048.new.5.bin       461732
 </code></pre>
 
 ![](Flashing%20av%20firmware_image003.png)
 
 First part of ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\at\\README.md:
 
-\# Notice:
+<pre>
+# Notice:
  AT firmware becomes larger since it supports more functions. So, we provide two firmwares here:
- \* 1024+1024: Normal AT, which is compiled from ESP8266\_NONOS\_SDK/examples/at, and uses mbedTLS lib.
- \* 512+512: Nano AT, which is compiled from ESP8266\_NONOS\_SDK/examples/at\_nano, and uses SSL lib that supports less cipher suites.
+ * 1024+1024: Normal AT, which is compiled from ESP8266_NONOS_SDK/examples/at, and uses mbedTLS lib.
+ * 512+512: Nano AT, which is compiled from ESP8266_NONOS_SDK/examples/at_nano, and uses SSL lib that supports less cipher suites.
  It is suggested to use normal AT(1024+1024), if your flash size is 2MB or larger.
- \# BOOT MODE
- \#\# download
- \#\#\# Flash size 8Mbit: 512KB+512KB
-     boot\_v1.2+.bin              0x00000
+ # BOOT MODE
+ ## download
+ ### Flash size 8Mbit: 512KB+512KB
+     boot_v1.2+.bin              0x00000
      user1.1024.new.2.bin        0x01000
-     esp\_init\_data\_default.bin   0xfc000
+     esp_init_data_default.bin   0xfc000
      blank.bin                   0x7e000 & 0xfe000
- \#\#\# Flash size 16Mbit-C1: 1024KB+1024KB
-     boot\_v1.2+.bin              0x00000
+ ### Flash size 16Mbit-C1: 1024KB+1024KB
+     boot_v1.2+.bin              0x00000
      user1.2048.new.5.bin        0x01000
-     esp\_init\_data\_default.bin   0x1fc000
+     esp_init_data_default.bin   0x1fc000
      blank.bin                   0xfe000 & 0x1fe000
 
 For an **ESP8266 with 8 Mbit / 1 Mbyte flash**, configure the ESP8266 Download Tool according to the information from the README.md file like below. Some deduction must be done, to find the correct files:
+</pre>
 
-**Text from README.md**
-
-**Remark**
-
-**Firmware file**
-
-**Start address**
-
+<table>
+<col width="33%" />
+<col />
+<col />
+<col />
+<tbody>
+<tr class="odd">
+<td align="left"><strong>Text from README.md</strong></td>
+<td align="left"><strong>Remark**</strong></td>
+<td align="left"><strong>Firmware file**</strong></td>
+<td align="left"><strong>Start address**</strong></td>
+<tr class="even">
+<td>
 boot\_v1.2+.bin                  0x00000
-
+</td><td>
 This means to choose a file with bootloader with version 1.2 or newer
-
+</td><td>
 bin\\boot\_v1.7.bin
-
+</td><td>
 0x0
-
+</td></tr><tr class="odd"><td>
 user1.1024.new.2.bin      0x01000
-
+</td><td>
 Finds this file in the 512+512 folder
-
+</td><td>
 bin\\at\\512+512\\user1.1024.new.2.bin
-
+</td><td>
 0x1000
-
+</td></tr><tr class="even"><td>
 esp\_init\_data\_default.bin  0xfc000
-
+</td><td>
 Matches with esp\_init\_data\_default\_v08.bin
-
+</td><td>
 bin\\esp\_init\_data\_default\_v08.bin
-
+</td><td>
 0xfc000
-
+</td></tr><tr class="odd"><td>
+</td><td>
 blank.bin           0x7e000 & 0xfe000
-
+</td><td>
 With two start addresses, this file must be flashed into two addresses
-
+</td><td>
 bin\\blank.bin
-
+</td><td>
 0x7e000
-
+</td></tr><tr class="odd"><td>
 bin\\blank.bin
-
+</td><td>
+&nbsp;
+</td><td>
+&nbsp;
+</td><td>
 0xfe000
-
- 
+</td></tr>
+</tbody>
+</table>
 
 For an **ESP8266 with 16 Mbit / 2 Mbyte flash**, configure the ESP8266 Download Tool according to the information from the README.md file like below. Some deduction must be done, to find the correct files:
 
