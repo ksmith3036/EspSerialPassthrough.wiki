@@ -80,7 +80,7 @@ Firmware may be found at https://www.espressif.com/en/support/download/at.
 Content of firmware download from espressif:
 
 <pre><code>
- <b>Filename                                                                        Size</b>
+ <b>Filename                                                                      Size</b>
  ESP8266_NonOS_AT_Bin_V1.7.4\.DS_Store                                          8196
  ESP8266_NonOS_AT_Bin_V1.7.4\ESP8266 NonOS AT Release Note.pdf                117598
  ESP8266_NonOS_AT_Bin_V1.7.4\bin\.DS_Store                                     10244
