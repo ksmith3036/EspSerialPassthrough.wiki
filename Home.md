@@ -79,6 +79,7 @@ Firmware may be found at https://www.espressif.com/en/support/download/at.
 
 Content of firmware download from espressif:
 
+```
 **Filename                                                                   Size**
  ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\.DS\_Store                                       8196
  ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\ESP8266 NonOS AT Release Note.pdf             117598
@@ -95,6 +96,7 @@ Content of firmware download from espressif:
  ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\at\_sdio\\README.md                           1764
  ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\at\_sdio\\1024+1024\\user1.2048.new.5.bin    461732
  ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\at\_sdio\\1024+1024\\user2.2048.new.5.bin    461732
+```
 
 ![](Flashing%20av%20firmware_image003.png)
 
