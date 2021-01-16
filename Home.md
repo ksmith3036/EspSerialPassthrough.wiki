@@ -6,9 +6,9 @@ Hardware
 
 ### Arduino
 
-Arduino MKR series, Arduino Zero or compatibles, based on SAMD21 or SAMD51 MCU’s with at least 8 Kbytes of SRAM and 16 Kbyte of flash, working at 3.3 volt.
+Arduino MKR series, Arduino Zero or compatibles, based on SAMD21 or SAMD51 MCUâ€™s with at least 8 Kbytes of SRAM and 16 Kbyte of flash, working at 3.3 volt.
 
-The MCU should have native USB for PC connection and hardware UART for connection to ESP, for best performance, like the SAMD-based MCU’s have.
+The MCU should have native USB for PC connection and hardware UART for connection to ESP, for best performance, like the SAMD-based MCUâ€™s have.
 
 ![Arduino MKR ZERO (I2S bus & SD for sound, music & digital audio data)](Flashing%20av%20firmware_image001.jpg)
 
@@ -16,7 +16,7 @@ The MCU should have native USB for PC connection and hardware UART for connectio
 
 *(ESP pinout diagram by blinkmaker on [www.instructables.com/Flash-or-Upgrade-Firmware-on-ESP8266-ESP-01-Module/](http://www.instructables.com/Flash-or-Upgrade-Firmware-on-ESP8266-ESP-01-Module/)*
 
- 
+Â 
 
 ### Hardware setup
 
@@ -70,7 +70,7 @@ Connect the ESP8266 (ESP-01) to the Arduino like this:
 </tbody>
 </table>
 
- 
+Â 
 
 Firmware from Espressif
 -----------------------
@@ -79,24 +79,24 @@ Firmware may be found at https://www.espressif.com/en/support/download/at.
 
 Content of firmware download from espressif:
 
-```
-**Filename                                                                   Size**
- ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\.DS\_Store                                       8196
- ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\ESP8266 NonOS AT Release Note.pdf             117598
- ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\.DS\_Store                                  10244
- ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\blank.bin                                   4096
- ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\boot\_v1.7.bin                               4080
- ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\esp\_init\_data\_default\_v08.bin                128
- ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\at\\.DS\_Store                                8196
- ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\at\\README.md                                2182
- ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\at\\1024+1024\\user1.2048.new.5.bin         413444
- ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\at\\1024+1024\\user2.2048.new.5.bin         413444
- ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\at\\512+512\\user1.1024.new.2.bin           413444
- ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\at\\512+512\\user2.1024.new.2.bin           413444
- ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\at\_sdio\\README.md                           1764
- ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\at\_sdio\\1024+1024\\user1.2048.new.5.bin    461732
- ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\at\_sdio\\1024+1024\\user2.2048.new.5.bin    461732
-```
+<pre><code>
+<b>FilenameÂ Â Â  Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Size</b>
+ ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\.DS\_StoreÂ Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â   Â  8196
+ ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\ESP8266 NonOS AT Release Note.pdfÂ Â Â Â Â Â Â Â Â Â Â Â     117598
+ ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\.DS\_StoreÂ Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  Â  10244
+ ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\blank.binÂ Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  Â   4096
+ ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\boot\_v1.7.binÂ Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  Â Â  4080
+ ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\esp\_init\_data\_default\_v08.binÂ Â Â Â Â Â Â Â Â  Â Â Â  128
+ ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\at\\.DS\_StoreÂ Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  Â Â  8196
+ ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\at\\README.mdÂ Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  Â Â  2182
+ ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\at\\1024+1024\\user1.2048.new.5.binÂ Â Â Â Â Â Â   413444
+ ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\at\\1024+1024\\user2.2048.new.5.binÂ Â Â Â Â Â Â   413444
+ ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\at\\512+512\\user1.1024.new.2.binÂ Â Â Â Â Â Â Â Â   413444
+ ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\at\\512+512\\user2.1024.new.2.binÂ Â Â Â Â Â Â Â Â   413444
+ ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\at\_sdio\\README.mdÂ Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  Â  1764
+ ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\at\_sdio\\1024+1024\\user1.2048.new.5.binÂ   461732
+ ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\at\_sdio\\1024+1024\\user2.2048.new.5.binÂ   461732
+</code></pre>
 
 ![](Flashing%20av%20firmware_image003.png)
 
@@ -110,15 +110,15 @@ First part of ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\at\\README.md:
  \# BOOT MODE
  \#\# download
  \#\#\# Flash size 8Mbit: 512KB+512KB
-     boot\_v1.2+.bin              0x00000
-     user1.1024.new.2.bin        0x01000
-     esp\_init\_data\_default.bin   0xfc000
-     blank.bin                   0x7e000 & 0xfe000
+ Â Â Â  boot\_v1.2+.binÂ Â Â Â Â Â Â Â Â Â Â Â Â  0x00000
+ Â Â Â  user1.1024.new.2.binÂ Â Â Â Â Â Â  0x01000
+ Â Â Â  esp\_init\_data\_default.binÂ Â  0xfc000
+ Â Â Â  blank.binÂ Â Â Â Â Â  Â Â Â Â Â Â Â Â Â Â Â Â 0x7e000 & 0xfe000
  \#\#\# Flash size 16Mbit-C1: 1024KB+1024KB
-     boot\_v1.2+.bin              0x00000
-     user1.2048.new.5.bin        0x01000
-     esp\_init\_data\_default.bin   0x1fc000
-     blank.bin                   0xfe000 & 0x1fe000
+ Â Â Â  boot\_v1.2+.binÂ Â Â Â Â Â Â Â Â Â Â Â Â  0x00000
+ Â Â Â  user1.2048.new.5.binÂ Â Â Â Â Â Â  0x01000
+ Â Â Â  esp\_init\_data\_default.binÂ Â  0x1fc000
+ Â Â Â  blank.binÂ Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â Â  0xfe000 & 0x1fe000
 
 For an **ESP8266 with 8 Mbit / 1 Mbyte flash**, configure the ESP8266 Download Tool according to the information from the README.md file like below. Some deduction must be done, to find the correct files:
 
@@ -130,7 +130,7 @@ For an **ESP8266 with 8 Mbit / 1 Mbyte flash**, configure the ESP8266 Download T
 
 **Start address**
 
-boot\_v1.2+.bin                  0x00000
+boot\_v1.2+.binÂ Â Â Â Â Â Â Â Â Â Â Â Â  Â Â Â Â 0x00000
 
 This means to choose a file with bootloader with version 1.2 or newer
 
@@ -138,7 +138,7 @@ bin\\boot\_v1.7.bin
 
 0x0
 
-user1.1024.new.2.bin      0x01000
+user1.1024.new.2.binÂ  Â Â Â Â 0x01000
 
 Finds this file in the 512+512 folder
 
@@ -146,7 +146,7 @@ bin\\at\\512+512\\user1.1024.new.2.bin
 
 0x1000
 
-esp\_init\_data\_default.bin  0xfc000
+esp\_init\_data\_default.bin Â 0xfc000
 
 Matches with esp\_init\_data\_default\_v08.bin
 
@@ -154,7 +154,7 @@ bin\\esp\_init\_data\_default\_v08.bin
 
 0xfc000
 
-blank.bin           0x7e000 & 0xfe000
+blank.binÂ Â Â Â Â Â Â Â Â Â  0x7e000 & 0xfe000
 
 With two start addresses, this file must be flashed into two addresses
 
@@ -166,7 +166,7 @@ bin\\blank.bin
 
 0xfe000
 
- 
+Â 
 
 For an **ESP8266 with 16 Mbit / 2 Mbyte flash**, configure the ESP8266 Download Tool according to the information from the README.md file like below. Some deduction must be done, to find the correct files:
 
@@ -178,7 +178,7 @@ For an **ESP8266 with 16 Mbit / 2 Mbyte flash**, configure the ESP8266 Download 
 
 **Start address**
 
-boot\_v1.2+.bin                  0x00000
+boot\_v1.2+.binÂ Â Â Â Â Â Â Â Â Â Â Â Â  Â Â Â Â 0x00000
 
 This means to choose a file with bootloader with version 1.2 or newer
 
@@ -186,7 +186,7 @@ bin\\boot\_v1.7.bin
 
 0x0
 
-user1.2048.new.5.bin      0x01000
+user1.2048.new.5.binÂ  Â Â Â Â 0x01000
 
 Finds this file in the 512+512 folder
 
@@ -194,7 +194,7 @@ bin\\at\\1024+1024\\user1.2048.new.5.bin
 
 0x1000
 
-esp\_init\_data\_default.bin  0x1fc000
+esp\_init\_data\_default.bin Â 0x1fc000
 
 Matches with esp\_init\_data\_default\_v08.bin
 
@@ -202,7 +202,7 @@ bin\\esp\_init\_data\_default\_v08.bin
 
 0x1fc000
 
-blank.bin           0xfe000 & 0x1fe000
+blank.binÂ Â Â Â Â Â Â Â Â Â  0xfe000 & 0x1fe000
 
 With two start addresses, this file must be flashed into two addresses
 
@@ -214,13 +214,13 @@ bin\\blank.bin
 
 0x1fe000
 
- 
+Â 
 
 If having a flash of 16 Mbit or more or wanting to use the AT-SDIO version for 16 Mbit flash, refer to the ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\at\_sdio\\README.md file.
 
 ### ESP firmware download tool
 
-The ESP firmware flashing  tool may be downloaded from [https://www.espressif.com/en/support/download/other-tools](https://www.espressif.com/en/support/download/other-tools).
+The ESP firmware flashing Â tool may be downloaded from [https://www.espressif.com/en/support/download/other-tools](https://www.espressif.com/en/support/download/other-tools).
 
 Unpack and run the flash download tool:
 
@@ -260,7 +260,7 @@ The program finds the crystal frequency (CrystFreq) and flash size. In my case i
 
 Then select the correct files to flash, according to the README.md file of the ESP firmware, and click START:
 
- 
+Â 
 
 ![](Flashing%20av%20firmware_image012.png)
 
@@ -281,4 +281,4 @@ Run the AT+GMR command:
 
 Firmware upgraded successfully!
 
- 
+Â 
