@@ -81,21 +81,21 @@ Content of firmware download from espressif:
 
 <pre><code>
  <b>Filename                                                                        Size</b>
- ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\.DS\_Store                                         8196
- ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\ESP8266 NonOS AT Release Note.pdf                117598
- ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\.DS\_Store                                   10244
- ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\blank.bin                                     4096
- ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\boot\_v1.7.bin                                4080
- ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\esp\_init\_data\_default\_v08.bin              128
- ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\at\\.DS\_Store                                8196
- ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\at\\README.md                                 2182
- ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\at\\1024+1024\\user1.2048.new.5.bin         413444
- ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\at\\1024+1024\\user2.2048.new.5.bin         413444
- ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\at\\512+512\\user1.1024.new.2.bin           413444
- ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\at\\512+512\\user2.1024.new.2.bin           413444
- ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\at\_sdio\\README.md                           1764
- ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\at\_sdio\\1024+1024\\user1.2048.new.5.bin   461732
- ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\at\_sdio\\1024+1024\\user2.2048.new.5.bin   461732
+ ESP8266_NonOS_AT_Bin_V1.7.4\.DS_Store                                          8196
+ ESP8266_NonOS_AT_Bin_V1.7.4\ESP8266 NonOS AT Release Note.pdf                117598
+ ESP8266_NonOS_AT_Bin_V1.7.4\bin\.DS_Store                                     10244
+ ESP8266_NonOS_AT_Bin_V1.7.4\bin\blank.bin                                      4096
+ ESP8266_NonOS_AT_Bin_V1.7.4\bin\boot_v1.7.bin                                  4080
+ ESP8266_NonOS_AT_Bin_V1.7.4\bin\esp_init_data_default_v08.bin                   128
+ ESP8266_NonOS_AT_Bin_V1.7.4\bin\at\.DS_Store                                   8196
+ ESP8266_NonOS_AT_Bin_V1.7.4\bin\at\README.md                                   2182
+ ESP8266_NonOS_AT_Bin_V1.7.4\bin\at\1024+1024\user1.2048.new.5.bin            413444
+ ESP8266_NonOS_AT_Bin_V1.7.4\bin\at\1024+1024\user2.2048.new.5.bin            413444
+ ESP8266_NonOS_AT_Bin_V1.7.4\bin\at\512+512\user1.1024.new.2.bin              413444
+ ESP8266_NonOS_AT_Bin_V1.7.4\bin\at\512+512\user2.1024.new.2.bin              413444
+ ESP8266_NonOS_AT_Bin_V1.7.4\bin\at_sdio\README.md                              1764
+ ESP8266_NonOS_AT_Bin_V1.7.4\bin\at_sdio\1024+1024\user1.2048.new.5.bin       461732
+ ESP8266_NonOS_AT_Bin_V1.7.4\bin\at_sdio\1024+1024\user2.2048.new.5.bin       461732
 </code></pre>
 
 ![](Flashing%20av%20firmware_image003.png)
