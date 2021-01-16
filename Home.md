@@ -80,7 +80,7 @@ Firmware may be found at https://www.espressif.com/en/support/download/at.
 Content of firmware download from espressif:
 
 <pre><code>
-<b>Filename                                                                   Size</b>
+ <b>Filename                                                                      Size</b>
  ESP8266_NonOS_AT_Bin_V1.7.4\.DS_Store                                          8196
  ESP8266_NonOS_AT_Bin_V1.7.4\ESP8266 NonOS AT Release Note.pdf                117598
  ESP8266_NonOS_AT_Bin_V1.7.4\bin\.DS_Store                                     10244
@@ -135,8 +135,7 @@ For an **ESP8266 with 8 Mbit / 1 Mbyte flash**, configure the ESP8266 Download T
 <td align="left"><strong>Remark</strong></td>
 <td align="left"><strong>Firmware file</strong></td>
 <td align="left"><strong>Start address</strong></td>
-<tr class="even">
-<td>
+<tr class="even"><td>
 boot_v1.2+.bin                  0x00000
 </td><td>
 This means to choose a file with bootloader with version 1.2 or newer
@@ -168,7 +167,7 @@ With two start addresses, this file must be flashed into two addresses
 bin\blank.bin
 </td><td>
 0x7e000
-</td></tr><tr class="odd"><td>
+</td></tr><tr class="even"><td>
 &nbsp;
 </td><td>
 &nbsp;
@@ -182,50 +181,60 @@ bin\blank.bin
 
 For an **ESP8266 with 16 Mbit / 2 Mbyte flash**, configure the ESP8266 Download Tool according to the information from the README.md file like below. Some deduction must be done, to find the correct files:
 
-**Text from README.md**
-
-**Remark**
-
-**Firmware file**
-
-**Start address**
-
-boot\_v1.2+.bin                  0x00000
-
+<table>
+<col width="33%" />
+<col />
+<col />
+<col />
+<tbody>
+<tr class="odd">
+<td align="left"><strong>Text from README.md</strong></td>
+<td align="left"><strong>Remark</strong></td>
+<td align="left"><strong>Firmware file</strong></td>
+<td align="left"><strong>Start address</strong></td>
+<tr class="even"><td>
+boot_v1.2+.bin                  0x00000
+</td><td>
 This means to choose a file with bootloader with version 1.2 or newer
-
-bin\\boot\_v1.7.bin
-
+</td><td>
+bin\boot_v1.7.bin
+</td><td>
 0x0
-
+</td></tr><tr class="odd"><td>
 user1.2048.new.5.bin      0x01000
-
+</td><td>
 Finds this file in the 512+512 folder
-
-bin\\at\\1024+1024\\user1.2048.new.5.bin
-
+</td><td>
+bin\at\1024+1024\user1.2048.new.5.bin
+</td><td>
 0x1000
-
-esp\_init\_data\_default.bin  0x1fc000
-
-Matches with esp\_init\_data\_default\_v08.bin
-
-bin\\esp\_init\_data\_default\_v08.bin
-
+</td></tr><tr class="even"><td>
+esp_init_data_default.bin  0x1fc000
+</td><td>
+Matches with esp_init_data_default_v08.bin
+</td><td>
+bin\esp_init_data_default_v08.bin
+</td><td>
 0x1fc000
-
+</td></tr><tr class="odd"><td>
 blank.bin           0xfe000 & 0x1fe000
-
+</td><td>
 With two start addresses, this file must be flashed into two addresses
-
-bin\\blank.bin
-
+</td><td>
+bin\blank.bin
+</td><td>
 0xfe000
-
-bin\\blank.bin
-
+</td></tr><tr class="even"><td>
+&nbsp;
+</td><td>
+&nbsp;
+</td><td>
+bin\blank.bin
+</td><td>
 0x1fe000
-
+</td></tr>
+</tbody>
+</table>
  
 
 If having a flash of 16 Mbit or more or wanting to use the AT-SDIO version for 16 Mbit flash, refer to the ESP8266\_NonOS\_AT\_Bin\_V1.7.4\\bin\\at\_sdio\\README.md file.
@@ -252,7 +261,7 @@ Select ESP8266 DownloadTool
 
 Use SpiAutoSet to get parameters from ESP, by checking SpiAutoSet and pressing START with no files selected for flashing. Filenames may be listed, but they must be unchecked.
 
-When using an Arduino MKR or Zero, baud rate could be set at up to 1500000 baud. If using an Arduino without native USB, 115200 should be used.
+When using an Arduino MKR or Zero, baud rate could be set at up to 1500000 baud. If using an Arduino without native USB, 115200 should be used, and PASSTHROUGH_MODE should be set to FlashingMode in the sketch.
 
 ![](Flashing%20av%20firmware_image008.png)
 
